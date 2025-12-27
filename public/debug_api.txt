@@ -1,0 +1,5 @@
+{
+  "approval_probability": 0.2134499874273234,
+  "prediction": "REJECTED",
+  "rejection_probability": 0.7865500125726765
+}
